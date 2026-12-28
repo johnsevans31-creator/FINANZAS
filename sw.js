@@ -1,6 +1,6 @@
-const CACHE = "quincena-v9";
+const CACHE = "quincena-v10";
 const CHART = "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js";
-const FILES = ["./", "./index.html", CHART];
+const FILES = ["./", "./index.html", "./brujula.html", CHART];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
